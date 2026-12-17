@@ -20,6 +20,5 @@ This five-slide update covers:
 
 ## Final Presentation
 
-[View the final presentation (PDF)](COMM1280Project.pdf)
-
+[View the final presentation (PDF)](<Data Driven Pricing in Insurance.pdf>)
 Our final presentation is the same as our creative output: a four-page website covering insurance premiums across the U.S., health insurance in West Virginia, Nebraska and Iowa, auto insurance, and our references and AI disclosure. It's also in the [`data_story`](../data_story/) folder.
