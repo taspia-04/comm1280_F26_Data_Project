@@ -1,5 +1,3 @@
-## Data files for COMM1280 Final Data Project
-
 # Data
 
 This folder has the datasets we used for our project.
