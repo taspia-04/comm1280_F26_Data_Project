@@ -38,3 +38,26 @@ The average across every plan in the dataset is about $560 a month.
 ## How to Run
 
 Run the cells from top to bottom. The notebook reads data from `../data/`, so keep the folder structure the same.
+
+
+# Data Analysis: Auto Insurance
+
+### Notebook Overview
+
+The notebook works through the analysis in the following order:
+
+**1. Territorial Ratemaking:** Explains how geographic location influences insurance premiums. Using national insurance data, Louisiana and Vermont are compared to examine how terrain, weather, and road conditions contribute to differences in average annual insurance costs.
+
+**2. Traditional Data vs. Telematics:** Examines the limitations of historical claims data in predicting road conditions, driver behavior, and accident-related costs. It also explores how telematics provides real-time information on speeding, braking, merging, and distracted driving.
+
+**3. Factors Affecting Premiums:** Identifies factors influencing insurance costs, including weather, traffic density, population, miles driven, repair costs, telematics, and disposable income. The analysis retains population, miles driven, and disposable income as its primary variables.
+
+**4. State Comparison:** Compares Florida, Pennsylvania, and Maine using 2022 population, miles driven, and per capita disposable income.
+
+**5. Average Premiums:** Compares average auto insurance premiums across the three states.
+
+### Main Results
+
+Florida had the highest average premium ($1,663.66), followed by Pennsylvania ($1,117.83) and Maine ($831.22). Florida also had the highest population and total miles driven, while Maine had the lowest.
+
+Despite relatively similar disposable incomes in Florida and Pennsylvania, their average premiums differed by approximately $546. These findings highlight the relationship between geographic exposure, driving patterns, and differences in auto insurance costs.
